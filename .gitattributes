@@ -1,2 +1,47 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Detecta automáticamente archivos de texto y realiza la normalización LF
+* texto=automático
+# Personalizado para Visual Studio
+*.cs diff=csharp
+# Estándar para msysgit
+*.doc diff=como texto simple
+*.DOC diff=como texto simple
+*.docx diff=como texto simple
+*.DOCX diff=como texto simple
+*.dot diff=astextplain
+*.DOT diff=astextplain
+*.pdf diff=como texto simple
+*.PDF diff=astextplain
+*.rtf diff=como texto simple
+*.RTF diff=como texto simple
+
+# ------------------------
+#LFS
+#--------------------------
+# bibliotecas y paquetes
+*.a filtro=lfs -crlf
+*.apk filtro=lfs diff=lfs fusión=lfs -texto
+*.dll filtro=lfs -crlf
+*.dylib filtro=lfs diff=lfs fusión=lfs -texto
+*.exe filtro=lfs -crlf
+*.rar filtro=lfs diff=lfs fusionar=lfs -texto
+*.unitypackage filtro=lfs -crlf
+*.zip filtro=lfs -crlf
+
+# modelos y jugables
+*.blend filtro=lfs -crlf
+*.wav filtro=lfs diff=lfs fusión=lfs -texto
+
+# imágenes
+*.cubemap filtro=lfs -crlf
+*.exr filtro=lfs -crlf
+*.fbx filtro=lfs -crlf
+*.hdr filtro=lfs diff=lfs fusión=lfs -texto
+*.jpg filtro=lfs -crlf
+*.mp3 filtro=lfs -crlf
+*.mp4 filtro=lfs -crlf
+*.png filtro=lfs -crlf
+*.psd filtro=lfs -crlf
+*.tga filtro=lfs -crlf
+*.tif filtro=lfs -crlf
